@@ -4,7 +4,7 @@
 ## Summary
 
 - React Native engineer, 3+ years building and shipping production mobile apps
-- Independent since Aug 2025 — client work plus 7 self-published indie apps
+- Independent since Aug 2025 —  delivered 6 client apps and published 7 indie apps
 - Own the full lifecycle of every app: architecture, UI, App Store/Play Store setup, and post-launch support
 
 ## Apps
